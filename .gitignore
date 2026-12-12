@@ -1,0 +1,12 @@
+# Environment variables & API keys
+.env
+.env.*
+!.env.example
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+output.csv
+code/traces/
